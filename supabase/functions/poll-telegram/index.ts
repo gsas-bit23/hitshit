@@ -8,7 +8,7 @@ import { computeOutcome, pickPool } from "../_shared/outcome-core.mjs";
 
 const SB = Deno.env.get("SUPABASE_URL")!;
 const KEY = Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!;
-const CG = Deno.env.get("COINGECKO_API_KEY");
+let CG = Deno.env.get("COINGECKO_API_KEY");
 const CRON_SECRET = Deno.env.get("CRON_SECRET");
 const H = { apikey: KEY, Authorization: `Bearer ${KEY}`, "Content-Type": "application/json" };
 
@@ -20,6 +20,12 @@ async function db(path: string, init: RequestInit = {}) {
 }
 
 type Kol = { channel: string; last_post_id: number | null; extra: { tg_name?: string } | null };
+
+/** Fallback when function secrets aren't set: read server-side config via service-role-only RPC. */
+async function loadCfg() {
+  if (CG) return;
+  try { const r = await db("rpc/fn_config", { method: "POST", body: "{}" }); CG = r?.cg || undefined; } catch (_e) { /* scoring disabled */ }
+}
 
 async function poll(n: number) {
   const kols: Kol[] = await db(`kols?select=channel,last_post_id,extra&order=last_polled_at.asc.nullsfirst&limit=${n}`);
@@ -108,6 +114,7 @@ Deno.serve(async (req) => {
   const body = await req.json().catch(() => ({}));
   const n = Math.min(Number(body.n) || 25, 60);
   const started = Date.now();
+  await loadCfg();
   const polled = await poll(n);
   const scored = await score(Math.min(Number(body.score) || 20, 50)).catch((e) => ({ error: (e as Error).message }));
   return Response.json({ ok: true, ms: Date.now() - started, polled, scored });
