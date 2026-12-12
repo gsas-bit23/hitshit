@@ -12,7 +12,9 @@ export async function cg(path, tries = 4) {
     if (stamps.length >= RPM) { await sleep(60000 - (now - stamps[0]) + 50); continue; }
     stamps.push(Date.now());
     calls++;
-    const r = await fetch(BASE + path, { headers: { "x-cg-pro-api-key": KEY, accept: "application/json" } });
+    let r;
+    try { r = await fetch(BASE + path, { headers: { "x-cg-pro-api-key": KEY, accept: "application/json" }, signal: AbortSignal.timeout(30000) }); }
+    catch (e) { if (i >= tries) throw e; await sleep(2000); continue; }
     if (r.status === 404) return null;
     if (r.ok) return r.json();
     if (i >= tries) throw new Error(`cg ${r.status} ${path.split("?")[0]}`);

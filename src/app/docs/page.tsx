@@ -88,7 +88,7 @@ export default function Docs() {
         </p>
         <p>
           <b>KOL hit rate</b> = hits ÷ scored shills. <b>Avg pump / dump</b> = average peak pump / worst dump over the scored shills. The
-          leaderboard only includes KOLs with {MIN_SCORED} or more scored shills. The batch job scores up to each KOL&apos;s 40 most recent
+          leaderboard only includes KOLs with {MIN_SCORED} or more scored shills. The batch job scores up to each KOL&apos;s 80 most recent
           shills that are at least 24h old. Shills you open on a token page are scored on demand the same way.
         </p>
       </section>

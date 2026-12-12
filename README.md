@@ -42,7 +42,7 @@ All calls are server-side with the Pro key (`x-cg-pro-api-key`). The key never r
 | `GET /onchain/networks/solana/pools/{pool}/ohlcv/{minute\|hour\|day}?aggregate=&before_timestamp=&limit=1000&currency=usd&token={ca}` | USD candles for the chart and for scoring outcomes (`token={ca}` makes it correct even when the token is the quote side) |
 
 - **Chart:** fetched live when the page renders. The app picks 15m, 1h, 4h or 1d candles so the shill window fits in at most 3 pages of 1000 candles. The latest page is cached for 5 min and older pages for 24h (Next `fetch` revalidate).
-- **Batch scoring** (`scripts/compute-outcomes.mjs`): for each KOL, their 40 most recent shills at least 24h old. Shills are grouped by token, so each token needs 1 pools call plus a few OHLCV calls covering all its shill times. It stays under 280 requests/min, can resume after a stop, and caches pools/meta in the `tokens` table and results in `outcomes`.
+- **Batch scoring** (`scripts/compute-outcomes.mjs`): for each KOL, their 80 most recent shills at least 24h old. Shills are grouped by token, so each token needs 1 pools call plus a few OHLCV calls covering all its shill times. It stays under 280 requests/min, can resume after a stop, and caches pools/meta in the `tokens` table and results in `outcomes`.
 - **On demand:** opening a token page scores any of its shills that aren't scored yet, from the candles already fetched, and caches the results.
 - Pump.fun tokens: for each shill we use the pool with the most liquidity that already existed at the shill time. This handles bonding curve → AMM migrations.
 - Every data screen shows **"Data by Coingecko API"** linking to coingecko.com/en/api. If there is no data, the page says **"No chart data"**. Prices are never invented.
@@ -90,7 +90,7 @@ Data and scoring:
 ```bash
 set -a; . /path/to/secrets.env; set +a     # SUPABASE_URL, SUPABASE_ANON_KEY, INGEST_SECRET, COINGECKO_API_KEY
 npm run import-data                         # KOLs + shills from the collected Telegram dataset
-npm run compute                             # batch outcomes (resumable)
+npm run compute                             # batch outcomes, 80 most recent shills per KOL (resumable)
 psql … -c "select public.refresh_stats()"   # refresh leaderboard views
 npm run poll                                # one Node polling pass (same parser as the Edge Function)
 ```

@@ -8,7 +8,7 @@
     "start": "next start",
     "lint": "eslint",
     "import-data": "node scripts/import-data.mjs /workspace/shillscope-data",
-    "compute": "node scripts/compute-outcomes.mjs 40",
+    "compute": "node scripts/compute-outcomes.mjs 80",
     "poll": "node scripts/poll-telegram.mjs 25",
     "attest": "node scripts/attest.mjs 20",
     "program:build": "cd program && anchor build"

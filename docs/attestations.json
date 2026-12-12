@@ -1,107 +1,107 @@
 {
  "program": "5sDGHgeLZ8r37ffGj2s7sDAE2MBTbM56mkfphskM9gM8",
  "cluster": "devnet",
- "at": "2026-12-12T09:20:11.261Z",
+ "at": "2026-12-12T11:07:35.343Z",
  "items": [
   {
-   "channel": "w1lmorelaunch",
-   "pda": "GwVM37FAXSg44Zd6sjDjzMW3pVk233ntApP6XrF49wJM",
-   "sig": "26cEqm8DNv1VSBQCGwxUeEiUq24D1oKPPAmAqsr2cLenzQyrfdf19vsNoiwQ9YpFy2EBGrLYQoBCgNwy2XCHbU5i"
+   "channel": "cherrytrending",
+   "pda": "DyqwDRDEqCA1a4Vn8TX7rS856X6tyj8rXNDTmz55VhyX",
+   "sig": "2wWN62wsrH4asWxXmFKS8jqXvJCGoFmDLduUCoqWtsFG3E9763jR9aKf87KVWgCZty2um7RFADqwKFDiRAQKWmGj"
   },
   {
-   "channel": "ghastlygems",
-   "pda": "591Hz12JEaVd9fGHaoHG8i6hoHZ3h9qvzoDyy4kw1Bzk",
-   "sig": "5G5fCxyPtbxS8Gu8v7JJwTJaTsFjAMUqvdstbXg7bJYmnVP28vBqFon5VmTgBDyGzQQsStsfjQD1XfTxgDLi5P2Z"
-  },
-  {
-   "channel": "pumpwatch1",
-   "pda": "FLQRXqtio8oqvuenEdijYdUMvqymTyUUdCFGET5WbHpH",
-   "sig": "5yS2viVJq9Qw8pPM1n1zfZ3Smomd46UKfTM4stJHbA5MXvmWueutj4TPm25Ffk78sx1i9votYDXRVES7XeCWJs7A"
-  },
-  {
-   "channel": "mad_apes_gambles",
-   "pda": "8K29goXFe8M5Emn2Gn13RgvamMKKxvLmhYdyNhogTp9v",
-   "sig": "5NxMhg9NtTuNNwK4sJMt3uBK2obFzFsa3UK9bJKs3oaSDZ3crdjRg36oVDjkpne93UTUR9WxRfBfvYjLTQwtmm6m"
-  },
-  {
-   "channel": "thefirstwatch",
-   "pda": "BbH4F7BhEKDZVAVMYvvMtg9eg64A6RZg9YpTRLe1EhKG",
-   "sig": "58uUoAuSmEpWW9KqZhppYtGzJbYYHkWkRz4ddmr18bYxZEp4PMCwySHF4qPEEAFNXJyXARgkFzePHSu9PeujZhA1"
-  },
-  {
-   "channel": "noahhcalls",
-   "pda": "8WqqBanPEGEZ75hDj3bi5VBFwFDSdCGiFFbNmPoVbaDN",
-   "sig": "2cAccGPN7DB8bkQsLKE7EYYNrUbhzxEwKV5dgbmUKXD5Vz3DC9zj4V74cc4Yce68mv1Sj1FJ5CgoXuqW6LxHuzUe"
-  },
-  {
-   "channel": "animegems",
-   "pda": "4yHok7u6orKVEHVY6FMEi1YyBp6CfqKyabbngCxhNkQv",
-   "sig": "BDDoqsgWWd4e2atog86soHTMuHELFRSdR57wVqfNNF8VtrHmwjQureHHfRTT6LX1WSMfyQNVbyK3c94UP1bLqms"
-  },
-  {
-   "channel": "dwen_exchange",
-   "pda": "zETjWrtYu69pZm42zae6koVKvvb7eTzAt1JeQ2ihHr4",
-   "sig": "5EkuxAhFS6K2HHtqfu2jsQTjiDZcvA5vekGsQgsWDacMaLwu8EYpRT1jaWjcH8euqDjT5ocEVomzak7YAGYef8vp"
-  },
-  {
-   "channel": "dr_crypto_xs",
-   "pda": "3vemqHHMXgwzAcgxYGq2tPTJCTZdcDJVAVoxzLT69Ene",
-   "sig": "AqAXcH6GQdid2CLdrZMZSkhUeJP1pd6WXoixfLoEzCyy88o1NYGs9WiExyJ8Rw2iY7EKPDE6xqwQ5vxCNh74Zbu"
-  },
-  {
-   "channel": "gorgo_crew",
-   "pda": "6ejoCJmYU3yPi1p9DXdBJNh796o4yFsFzsw3HYzHV6Gq",
-   "sig": "2DXhC35N7PpUXb1z5YRMd7enmE3cuG6QtWaWHyyz1AV3AVDm7YmM1E4uJEVrhBdCAXi5z3mx7aJBtMdW76i8ogA6"
-  },
-  {
-   "channel": "bossmancallsofficial",
-   "pda": "46kaPCY6r6Qg4rynb6Y4EL1iC2eJuVA51YdxcCUYgzEn",
-   "sig": "ZBDhu2fGfcCsSFkFtdovft9t184jKfakySBdfcGiodv4AStdxCnEd9N9dtn5A1btPAUcXD4QAKYTe8LC13cSo8g"
-  },
-  {
-   "channel": "alphataylorgems",
-   "pda": "4utWdgpL36KQyeMjDQdYRdjGhxNtdMpKuW7csjqPSXGw",
-   "sig": "3Z6ATXucZSsk2LUezfn3Js4V8E1Xt1FJxpejiaaAGzgwBoZ3CPnLMf1sKjHvB1tEYugsAM84e7cFQvni4ZS1NH77"
-  },
-  {
-   "channel": "user79089",
-   "pda": "9HgysEhv2MZq78BUtim6toUmDvHRh6obShNuUjp2Euyb",
-   "sig": "TqMVX2GbkaSQJnSVsPxLad2ZSPdbcXc5CR1j2G6WkB6dRULqBj9hNzngmtRz3s26zjNHpHusuqBFiyqf8ufZZz6"
-  },
-  {
-   "channel": "fanboycalls",
-   "pda": "qeNcySzKEHNdjundBEmUd22arqJFp3FTKJADy292iMW",
-   "sig": "3Do7wnqQEh732Y2mBB4VQaD85N5BpNkUFr6CpgV1xyXBpxjbwUiRyBAYssCDhXJdaTX9f754Gw3H48zR2AzQBSTz"
+   "channel": "kolscope",
+   "pda": "CEWY56RBFeuZUjY6Eefofq1eDide9zYyTg3EckokC9Qd",
+   "sig": "5qxitUYQ29sJLmix8hVVUStVju6YJpWfaH35CP3XATZsLwsxjymtcy4Vp2YTmZstq3pXCEURK1qTJq1FXfAjGTFV"
   },
   {
    "channel": "wizzycasino",
    "pda": "EEYi5zoC163jygYmDGrVsMx8rtcim4amD2QYKDbFtT9c",
-   "sig": "3o23NjLNyYse5HSemBjfEgASM7V3qiP8CoQnH3xBXeB7sLSjCujYWF8kogEqhjwYV2Kvw1WnVq6K9T6UsSHaCQyG"
+   "sig": "2d96g3MZJzTWNL5rQmuGffyLC9hLVV6uip89ySXXXGA8zbpg1dkgNJdbYWcdsDoE5HkeVC4ZyMykRdUokkgcZaCR"
   },
   {
-   "channel": "explorer_gems",
-   "pda": "FTkmbJBE47UP9A3dFNMYiCAFFasQ3cyGppU93dMUpKkR",
-   "sig": "4yGn6LwfkWBvxtRGpv8kayPqxqEiEVqG6WMziiQYNhoDMvDGK7wLT4pZumc1RcR8qQy2EAcxqrGJCwqFKETtA1Xj"
+   "channel": "spidersjournal",
+   "pda": "3EMxcx9uydcysv6gBfo6a4yEomvW2BeXxXwDz5BsCSGM",
+   "sig": "SA5TMc29AxzWAwTCCX3DRJZXkxj272vV654iuwgedKdVMfmyFYkh413n9R55de9MkPzwvnt7Szz9zMrMPStv9dg"
   },
   {
-   "channel": "dippy_calls",
-   "pda": "5o2D34JsLhr5yKgd8gu989tUnyMF3N4odENHe5G713iP",
-   "sig": "3cwwcnFNfJExxhP5L9retGqGFJrobGcQzB5egBs6NX17FGWMSigo8nRLhhVDp58JCg48XsqmauDAmqPtcpVDVsEo"
+   "channel": "pumpwatch1",
+   "pda": "FLQRXqtio8oqvuenEdijYdUMvqymTyUUdCFGET5WbHpH",
+   "sig": "5wao1uDdqPpCwGaAqCqGD25ga6NiCqMaBc9KvJUpiCpf7r4DGS41kTxxAGhk2rnVuqrgEz3zDntMa9y8QENeEbPK"
   },
   {
-   "channel": "nomsgems",
-   "pda": "AUufPvT7Ntdbmc6MDc8ZvockPsWG94gqS6hBzeiRx1XV",
-   "sig": "4Yf7uNiN4TQbdTPLSC9u3CpPiCAHvCcxqMRQvMdnck58tioFdAgenM6Jxon65erRCZ7D6FfWp7tVmdxLQTBQu2ck"
+   "channel": "seekrtrending",
+   "pda": "CDRKmyFFwTS2NFWoAVKi7gxVUwgZPSDe24kuXbpCy8Tm",
+   "sig": "4f5Hm8R2kTBvxrDNEqa6EtiSFPQ94rZ5KYzhCXDscyggnsLaMiNDy5SBZdgeHNmoHczCV8AEsoXgTAvFKrZfuia6"
   },
   {
-   "channel": "veigarcalls",
-   "pda": "2pquBL7kU9nt62BUss6v1qSDRivLXtdyJyyoCz3nV76e",
-   "sig": "d5tTu6CcYWBCWiA5o7HhN2Fu7vKAgbsziGm7cNNm5XDPLbS563iUHXXnkQzPNKL9kF53iDDhDR6swoAoEATEkVb"
+   "channel": "chasebillions",
+   "pda": "Cq3aw45UnTVcazrDxMri5mSEm49ofarkMBBjpR8vgnxA",
+   "sig": "2XKiHtQCxfyTi5gQ8SWyNmo8XQfAwFuzeZPg2MLfTKEaAuffmPUwiaxvGTy2GKcpVy1cPphEgaX7VQrq2iasCQaW"
   },
   {
-   "channel": "ljccabals",
-   "pda": "48j8Lsmq2F26APhe37xf7Ud4eepoyTjSPwUE2EfBtGfe",
-   "sig": "ggbC2G58tqFSFwDfJVufWBryUEaCYSgx3UALKNUGrVK4rhLDgdiQ6uqXbSKWzdZw5ffK16CDuk2doUNkcGu6QPZ"
+   "channel": "ziongems",
+   "pda": "7UYK5sBy5fqjw59Q7KX6bruWZdj97o1ErFwL5PKrU6X2",
+   "sig": "s6sBzqsf7Rs4iz1DZi825NcJuaFfeneBRTsgo72mnegwTCh86rh5NRG3SVt7Bs9Qx5ofxYq9uPrPFiaKXpnreC2"
+  },
+  {
+   "channel": "mad_apes_gambles",
+   "pda": "8K29goXFe8M5Emn2Gn13RgvamMKKxvLmhYdyNhogTp9v",
+   "sig": "4tjDrferbsAr2NSA4uTDbBddM5zz6Egnxi5gexvRQ4pkSzxTKSLv4HZVqeHLjKubXLS9cxJnHUkCcShjsAVCxdga"
+  },
+  {
+   "channel": "oxmistblade",
+   "pda": "8TGZonYqDv2h2HrCBp5YxN3CfcZPhtw1AoH8tzeSVChN",
+   "sig": "2UR6i9g2PRDscAftGL7KhyjMtfTYxzGuUzjKx7QkSiyEcmQGFcatVrpP9tbDb2s4qQiZAAKJoD5PGNxq8nHcqeZi"
+  },
+  {
+   "channel": "alphacooks",
+   "pda": "Eq71Jmx7yNhHadUkKTbKfeMtsqN6hrAWP1xvBBSvqWWp",
+   "sig": "4KpUoRri8daX77GeQgnJbnYsm4F72Ky1v7wafAoTdZH81ToKu84uu3gcV3s9hN4zPp5TGQ3YE4wWQFspeksqtnvy"
+  },
+  {
+   "channel": "eustazzcooks",
+   "pda": "C8oaCjcgVAJ4JwUYtuDKoHdZm9ZU88rNvrW6mmWGtzQE",
+   "sig": "zmZQy5D4RfKvv3LX7GbTwsqrF1aH8F3g4y4wY8kjMtZVW99sQYqmjmA7VMpEdq66sR64wZVVPgdiXGjhu2nqU2P"
+  },
+  {
+   "channel": "shitcoingemsalert",
+   "pda": "CBCGLZouXEhk7PybP5KdWh6Wf94Jm9DiMp8rpFt32fEh",
+   "sig": "kPMZMNhryu8FnqUM33pCfKheEE43N4zM7kdZdT6JWiuFiF1b4GK56xDPoo6g5VQQnz76AR84LvBjdfoih2DGoQV"
+  },
+  {
+   "channel": "rilsio",
+   "pda": "G1mwaYFX1J5RHFV1QCSpwDuhhX2Yypwi9UxMP7raUGN8",
+   "sig": "21autria4bf2axA6TG81oB9PHEVhDcUJxdPTVyFbDn5AWYquBET8K4nbJShvpmrmN6pNmkNqeDo2qdCmqfRC9QFx"
+  },
+  {
+   "channel": "marketmilkersol",
+   "pda": "5Ne3kzQRpN18aa4DM8YTGu9kE8X6XuMyEnSuncdezZet",
+   "sig": "2rtwCyZ1wn7TZwooRwgww2tKLhHXqx8BN1fzr7Z55N6CzW7LZsPivZ65ZF6rQ271VtKhHDDBBqMzoBGJUW5Qnjnv"
+  },
+  {
+   "channel": "memesdontlies",
+   "pda": "EtSH5kdwwme7xBjpfRqJy5X1ibKxhmy1QaY6dQDNthKj",
+   "sig": "5sgH6Bk9362syDo5iyuBhxk49WrJDm3yMAbsijno1aQqFSV9d2C8M9czpLKMMRqQTRgXrKBTRVRzLGoyQrpMLYi4"
+  },
+  {
+   "channel": "mewgambles",
+   "pda": "7x2XBGkXjyvWUjFgPa6PYLbC94Ht2NjqeB69HjTSojiB",
+   "sig": "4x1KfvA4mk8QxS6x8e8FGMF5eLtcYL6d34LGXVM7NAfzJTHyxeNTnVSmAXewj3FR2GwpqQzxfbQjPGugJb89phYd"
+  },
+  {
+   "channel": "w1lmorelaunch",
+   "pda": "GwVM37FAXSg44Zd6sjDjzMW3pVk233ntApP6XrF49wJM",
+   "sig": "2FzypuCMF5gPNeR1GoyHB5joc7iojrB5rzcXhCFrXrX17JQKxWpLr5SHkQoK2hwNasq7EHSmUgewgU9jcV4Ttn4H"
+  },
+  {
+   "channel": "bagworkr",
+   "pda": "G4mKmTokN1hkbRDgMsdtYHgV5DSJkBLpCSGggn4YJV74",
+   "sig": "3h8QbpN3Z1pLkSGGt1mVKnnNvzTq13GqRj25EvX7nyieYgFa9o6CFrDQhBMWyYw66gh47MqbGcqKJL7MnUbo49Td"
+  },
+  {
+   "channel": "prerichplayground",
+   "pda": "Ds4nq2mytXwJYVEhrNdYTfYDC33xVzx26srjp9BgvFrz",
+   "sig": "25r6oTSKNMsMFV5S7MEcb5AANJRLj3s8CRMsJ8XMnjfWeDsCyJSG4tUmZEPDdUoKwSjKrdkeXnT8bq97sFZkvF8A"
   }
  ]
 }

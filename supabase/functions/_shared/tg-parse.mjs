@@ -93,7 +93,7 @@ export async function fetchNewPosts(channel, lastId, maxPages = 3, fetchImpl = f
   const all = new Map();
   let info = { subscribers: null };
   for (let p = 0; p < maxPages; p++) {
-    const r = await fetchImpl(url, { headers: { "user-agent": "Mozilla/5.0 (compatible; HitShitBot/1.0)", "accept-language": "en" } });
+    const r = await fetchImpl(url, { headers: { "user-agent": "Mozilla/5.0 (compatible; HitShitBot/1.0)", "accept-language": "en" }, signal: AbortSignal.timeout(15000) });
     if (!r.ok) throw new Error(`t.me ${r.status}`);
     const page = parsePage(await r.text(), channel);
     if (p === 0) info = page.info;

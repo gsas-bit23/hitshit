@@ -10,7 +10,9 @@ const clean = (s) => s.replace(/\\u0000/g, "").replace(/\\ud[89ab][0-9a-f]{2}(?!
 
 export async function rpc(fn, body, tries = 4) {
   for (let i = 0; ; i++) {
-    const r = await fetch(`${SB}/rest/v1/rpc/${fn}`, { method: "POST", headers: H, body: clean(JSON.stringify(body)) });
+    let r;
+    try { r = await fetch(`${SB}/rest/v1/rpc/${fn}`, { method: "POST", headers: H, body: clean(JSON.stringify(body)), signal: AbortSignal.timeout(60000) }); }
+    catch (e) { if (i >= tries) throw e; await sleep(2000); continue; }
     const t = await r.text();
     if (r.ok) return t ? JSON.parse(t) : null;
     if (i >= tries) throw new Error(`rpc ${fn} ${r.status}: ${t.slice(0, 300)}`);

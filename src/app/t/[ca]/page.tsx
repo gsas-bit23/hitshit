@@ -85,7 +85,7 @@ export default async function TokenPage({ params }: PageProps<"/t/[ca]">) {
                   <Ret v={s.outcomes?.status === "ok" ? s.outcomes.peak_ret : null} />
                 </span>
                 <span className="w-20 text-right">
-                  <Verdict o={s.outcomes} />
+                  <Verdict o={s.outcomes} ts={s.ts} />
                 </span>
                 <a href={s.post_url} target="_blank" rel="noreferrer" className="text-mute hover:text-fg" aria-label="Telegram post">
                   ↗

@@ -35,3 +35,5 @@ export function dur(min: number | null | undefined) {
 
 export const kolName = (k: { x_display_name?: string | null; tg_title?: string | null; channel: string }) =>
   k.x_display_name || k.tg_title || k.channel;
+
+export const isFresh = (iso?: string) => (iso ? Date.now() - Date.parse(iso) < 24 * 3600e3 : false);

@@ -115,7 +115,7 @@ export default async function KolPage({ params }: PageProps<"/kol/[channel]">) {
                 <span className="hidden w-16 text-right text-xs text-mute sm:block">{ago(r.ts)}</span>
                 <span className="hidden w-16 text-right sm:block"><Ret v={r.outcomes?.status === "ok" ? r.outcomes.ret_24h : null} /></span>
                 <span className="w-16 text-right"><Ret v={r.outcomes?.status === "ok" ? r.outcomes.peak_ret : null} /></span>
-                <span className="w-20 text-right"><Verdict o={r.outcomes} /></span>
+                <span className="w-20 text-right"><Verdict o={r.outcomes} ts={r.ts} /></span>
                 <a href={r.post_url} target="_blank" rel="noreferrer" className="text-mute hover:text-fg" aria-label="Telegram post">↗</a>
               </div>
             );

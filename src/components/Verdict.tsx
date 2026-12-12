@@ -1,10 +1,12 @@
 import { isHit } from "@/lib/outcome-core.mjs";
 import type { Outcome } from "@/lib/types";
+import { isFresh } from "@/lib/format";
 
-export default function Verdict({ o, size = "sm" }: { o: Outcome | null | undefined; size?: "sm" | "lg" }) {
+export default function Verdict({ o, size = "sm", ts }: { o: Outcome | null | undefined; size?: "sm" | "lg"; ts?: string }) {
   const cls = size === "lg" ? "px-3 py-1 text-lg" : "px-2 py-0.5 text-xs";
   if (!o || o.status !== "ok") {
-    const label = !o ? "unscored" : o.status === "pending" ? "<24h" : o.status.replace("_", " ");
+    const fresh = isFresh(ts);
+    const label = !o ? (fresh ? "<24h" : "unscored") : o.status === "pending" ? "<24h" : o.status.replace("_", " ");
     return <span className={`chip ${cls} text-mute`}>{label}</span>;
   }
   return isHit(o) ? (
