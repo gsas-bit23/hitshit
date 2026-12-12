@@ -1,0 +1,25 @@
+# deps / build
+node_modules
+.next
+out
+build
+target
+*.tsbuildinfo
+next-env.d.ts
+.vercel
+
+# env (keep example)
+.env*
+!.env.example
+
+# keys
+*keypair*.json
+id.json
+**/deploy/*.json
+.anchor
+test-ledger
+
+# misc
+.DS_Store
+npm-debug.log*
+*.log

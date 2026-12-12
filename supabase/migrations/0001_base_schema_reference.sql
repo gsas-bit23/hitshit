@@ -1,0 +1,3 @@
+-- Reference only: base tables + RLS + ingest RPC were pre-created in the Supabase project
+-- (kols, shills, tokens, outcomes; anon SELECT; writes via public.ingest(secret, tbl, rows, conflict)).
+-- See README "Database". The statements below are what this repo added on top.

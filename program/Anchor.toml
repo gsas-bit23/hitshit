@@ -1,0 +1,14 @@
+[toolchain]
+anchor_version = "0.32.1"
+
+[features]
+resolution = true
+skip-lint = false
+
+[programs.devnet]
+hitshit = "5sDGHgeLZ8r37ffGj2s7sDAE2MBTbM56mkfphskM9gM8"
+
+[provider]
+cluster = "devnet"
+# deployer keypair lives OUTSIDE the repo; set your own path
+wallet = "/workspace/solperp-notes/secrets/devnet-deployer.json"

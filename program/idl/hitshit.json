@@ -1,0 +1,249 @@
+{
+  "address": "5sDGHgeLZ8r37ffGj2s7sDAE2MBTbM56mkfphskM9gM8",
+  "metadata": {
+    "name": "hitshit",
+    "version": "0.1.0",
+    "spec": "0.1.0",
+    "description": "HitShit: devnet attestation of KOL shill scores"
+  },
+  "instructions": [
+    {
+      "name": "init_config",
+      "docs": [
+        "One-time: the signer becomes the attestation authority."
+      ],
+      "discriminator": [
+        23,
+        235,
+        115,
+        232,
+        168,
+        96,
+        1,
+        231
+      ],
+      "accounts": [
+        {
+          "name": "config",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  99,
+                  111,
+                  110,
+                  102,
+                  105,
+                  103
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "authority",
+          "writable": true,
+          "signer": true
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        }
+      ],
+      "args": []
+    },
+    {
+      "name": "upsert_score",
+      "docs": [
+        "Create or update a KOL's score (authority only)."
+      ],
+      "discriminator": [
+        112,
+        129,
+        191,
+        211,
+        22,
+        85,
+        36,
+        150
+      ],
+      "accounts": [
+        {
+          "name": "config",
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  99,
+                  111,
+                  110,
+                  102,
+                  105,
+                  103
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "score",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  107,
+                  111,
+                  108
+                ]
+              },
+              {
+                "kind": "arg",
+                "path": "channel"
+              }
+            ]
+          }
+        },
+        {
+          "name": "authority",
+          "writable": true,
+          "signer": true,
+          "relations": [
+            "config"
+          ]
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        }
+      ],
+      "args": [
+        {
+          "name": "channel",
+          "type": "string"
+        },
+        {
+          "name": "hit_rate_bps",
+          "type": "u16"
+        },
+        {
+          "name": "scored",
+          "type": "u32"
+        },
+        {
+          "name": "avg_pump_bps",
+          "type": "i32"
+        },
+        {
+          "name": "avg_dump_bps",
+          "type": "i32"
+        }
+      ]
+    }
+  ],
+  "accounts": [
+    {
+      "name": "Config",
+      "discriminator": [
+        155,
+        12,
+        170,
+        224,
+        30,
+        250,
+        204,
+        130
+      ]
+    },
+    {
+      "name": "KolScore",
+      "discriminator": [
+        220,
+        185,
+        205,
+        194,
+        63,
+        240,
+        18,
+        129
+      ]
+    }
+  ],
+  "errors": [
+    {
+      "code": 6000,
+      "name": "BadChannel",
+      "msg": "channel must be 1-32 bytes"
+    },
+    {
+      "code": 6001,
+      "name": "BadRate",
+      "msg": "hit rate must be <= 10000 bps"
+    }
+  ],
+  "types": [
+    {
+      "name": "Config",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "authority",
+            "type": "pubkey"
+          },
+          {
+            "name": "bump",
+            "type": "u8"
+          }
+        ]
+      }
+    },
+    {
+      "name": "KolScore",
+      "docs": [
+        "Layout read by the web app (src/lib/attest.ts): disc(8) authority(32) channel(4+n) u16 u32 i32 i32 i64 u8"
+      ],
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "authority",
+            "type": "pubkey"
+          },
+          {
+            "name": "channel",
+            "type": "string"
+          },
+          {
+            "name": "hit_rate_bps",
+            "type": "u16"
+          },
+          {
+            "name": "scored",
+            "type": "u32"
+          },
+          {
+            "name": "avg_pump_bps",
+            "type": "i32"
+          },
+          {
+            "name": "avg_dump_bps",
+            "type": "i32"
+          },
+          {
+            "name": "updated_at",
+            "type": "i64"
+          },
+          {
+            "name": "bump",
+            "type": "u8"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+ "program": "5sDGHgeLZ8r37ffGj2s7sDAE2MBTbM56mkfphskM9gM8",
+ "cluster": "devnet",
+ "at": "2026-12-12T09:20:11.261Z",
+ "items": [
+  {
+   "channel": "w1lmorelaunch",
+   "pda": "GwVM37FAXSg44Zd6sjDjzMW3pVk233ntApP6XrF49wJM",
+   "sig": "26cEqm8DNv1VSBQCGwxUeEiUq24D1oKPPAmAqsr2cLenzQyrfdf19vsNoiwQ9YpFy2EBGrLYQoBCgNwy2XCHbU5i"
+  },
+  {
+   "channel": "ghastlygems",
+   "pda": "591Hz12JEaVd9fGHaoHG8i6hoHZ3h9qvzoDyy4kw1Bzk",
+   "sig": "5G5fCxyPtbxS8Gu8v7JJwTJaTsFjAMUqvdstbXg7bJYmnVP28vBqFon5VmTgBDyGzQQsStsfjQD1XfTxgDLi5P2Z"
+  },
+  {
+   "channel": "pumpwatch1",
+   "pda": "FLQRXqtio8oqvuenEdijYdUMvqymTyUUdCFGET5WbHpH",
+   "sig": "5yS2viVJq9Qw8pPM1n1zfZ3Smomd46UKfTM4stJHbA5MXvmWueutj4TPm25Ffk78sx1i9votYDXRVES7XeCWJs7A"
+  },
+  {
+   "channel": "mad_apes_gambles",
+   "pda": "8K29goXFe8M5Emn2Gn13RgvamMKKxvLmhYdyNhogTp9v",
+   "sig": "5NxMhg9NtTuNNwK4sJMt3uBK2obFzFsa3UK9bJKs3oaSDZ3crdjRg36oVDjkpne93UTUR9WxRfBfvYjLTQwtmm6m"
+  },
+  {
+   "channel": "thefirstwatch",
+   "pda": "BbH4F7BhEKDZVAVMYvvMtg9eg64A6RZg9YpTRLe1EhKG",
+   "sig": "58uUoAuSmEpWW9KqZhppYtGzJbYYHkWkRz4ddmr18bYxZEp4PMCwySHF4qPEEAFNXJyXARgkFzePHSu9PeujZhA1"
+  },
+  {
+   "channel": "noahhcalls",
+   "pda": "8WqqBanPEGEZ75hDj3bi5VBFwFDSdCGiFFbNmPoVbaDN",
+   "sig": "2cAccGPN7DB8bkQsLKE7EYYNrUbhzxEwKV5dgbmUKXD5Vz3DC9zj4V74cc4Yce68mv1Sj1FJ5CgoXuqW6LxHuzUe"
+  },
+  {
+   "channel": "animegems",
+   "pda": "4yHok7u6orKVEHVY6FMEi1YyBp6CfqKyabbngCxhNkQv",
+   "sig": "BDDoqsgWWd4e2atog86soHTMuHELFRSdR57wVqfNNF8VtrHmwjQureHHfRTT6LX1WSMfyQNVbyK3c94UP1bLqms"
+  },
+  {
+   "channel": "dwen_exchange",
+   "pda": "zETjWrtYu69pZm42zae6koVKvvb7eTzAt1JeQ2ihHr4",
+   "sig": "5EkuxAhFS6K2HHtqfu2jsQTjiDZcvA5vekGsQgsWDacMaLwu8EYpRT1jaWjcH8euqDjT5ocEVomzak7YAGYef8vp"
+  },
+  {
+   "channel": "dr_crypto_xs",
+   "pda": "3vemqHHMXgwzAcgxYGq2tPTJCTZdcDJVAVoxzLT69Ene",
+   "sig": "AqAXcH6GQdid2CLdrZMZSkhUeJP1pd6WXoixfLoEzCyy88o1NYGs9WiExyJ8Rw2iY7EKPDE6xqwQ5vxCNh74Zbu"
+  },
+  {
+   "channel": "gorgo_crew",
+   "pda": "6ejoCJmYU3yPi1p9DXdBJNh796o4yFsFzsw3HYzHV6Gq",
+   "sig": "2DXhC35N7PpUXb1z5YRMd7enmE3cuG6QtWaWHyyz1AV3AVDm7YmM1E4uJEVrhBdCAXi5z3mx7aJBtMdW76i8ogA6"
+  },
+  {
+   "channel": "bossmancallsofficial",
+   "pda": "46kaPCY6r6Qg4rynb6Y4EL1iC2eJuVA51YdxcCUYgzEn",
+   "sig": "ZBDhu2fGfcCsSFkFtdovft9t184jKfakySBdfcGiodv4AStdxCnEd9N9dtn5A1btPAUcXD4QAKYTe8LC13cSo8g"
+  },
+  {
+   "channel": "alphataylorgems",
+   "pda": "4utWdgpL36KQyeMjDQdYRdjGhxNtdMpKuW7csjqPSXGw",
+   "sig": "3Z6ATXucZSsk2LUezfn3Js4V8E1Xt1FJxpejiaaAGzgwBoZ3CPnLMf1sKjHvB1tEYugsAM84e7cFQvni4ZS1NH77"
+  },
+  {
+   "channel": "user79089",
+   "pda": "9HgysEhv2MZq78BUtim6toUmDvHRh6obShNuUjp2Euyb",
+   "sig": "TqMVX2GbkaSQJnSVsPxLad2ZSPdbcXc5CR1j2G6WkB6dRULqBj9hNzngmtRz3s26zjNHpHusuqBFiyqf8ufZZz6"
+  },
+  {
+   "channel": "fanboycalls",
+   "pda": "qeNcySzKEHNdjundBEmUd22arqJFp3FTKJADy292iMW",
+   "sig": "3Do7wnqQEh732Y2mBB4VQaD85N5BpNkUFr6CpgV1xyXBpxjbwUiRyBAYssCDhXJdaTX9f754Gw3H48zR2AzQBSTz"
+  },
+  {
+   "channel": "wizzycasino",
+   "pda": "EEYi5zoC163jygYmDGrVsMx8rtcim4amD2QYKDbFtT9c",
+   "sig": "3o23NjLNyYse5HSemBjfEgASM7V3qiP8CoQnH3xBXeB7sLSjCujYWF8kogEqhjwYV2Kvw1WnVq6K9T6UsSHaCQyG"
+  },
+  {
+   "channel": "explorer_gems",
+   "pda": "FTkmbJBE47UP9A3dFNMYiCAFFasQ3cyGppU93dMUpKkR",
+   "sig": "4yGn6LwfkWBvxtRGpv8kayPqxqEiEVqG6WMziiQYNhoDMvDGK7wLT4pZumc1RcR8qQy2EAcxqrGJCwqFKETtA1Xj"
+  },
+  {
+   "channel": "dippy_calls",
+   "pda": "5o2D34JsLhr5yKgd8gu989tUnyMF3N4odENHe5G713iP",
+   "sig": "3cwwcnFNfJExxhP5L9retGqGFJrobGcQzB5egBs6NX17FGWMSigo8nRLhhVDp58JCg48XsqmauDAmqPtcpVDVsEo"
+  },
+  {
+   "channel": "nomsgems",
+   "pda": "AUufPvT7Ntdbmc6MDc8ZvockPsWG94gqS6hBzeiRx1XV",
+   "sig": "4Yf7uNiN4TQbdTPLSC9u3CpPiCAHvCcxqMRQvMdnck58tioFdAgenM6Jxon65erRCZ7D6FfWp7tVmdxLQTBQu2ck"
+  },
+  {
+   "channel": "veigarcalls",
+   "pda": "2pquBL7kU9nt62BUss6v1qSDRivLXtdyJyyoCz3nV76e",
+   "sig": "d5tTu6CcYWBCWiA5o7HhN2Fu7vKAgbsziGm7cNNm5XDPLbS563iUHXXnkQzPNKL9kF53iDDhDR6swoAoEATEkVb"
+  },
+  {
+   "channel": "ljccabals",
+   "pda": "48j8Lsmq2F26APhe37xf7Ud4eepoyTjSPwUE2EfBtGfe",
+   "sig": "ggbC2G58tqFSFwDfJVufWBryUEaCYSgx3UALKNUGrVK4rhLDgdiQ6uqXbSKWzdZw5ffK16CDuk2doUNkcGu6QPZ"
+  }
+ ]
+}
