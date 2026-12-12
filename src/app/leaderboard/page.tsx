@@ -5,6 +5,7 @@ import Avatar from "@/components/Avatar";
 import CgBadge from "@/components/CgBadge";
 
 export const revalidate = 600;
+const TOP = 50;
 export const metadata = { title: "Leaderboard — HitShit" };
 
 export default async function Leaderboard() {
@@ -23,19 +24,19 @@ export default async function Leaderboard() {
         {all.length} KOLs with {MIN_SCORED}+ scored shills. <Link href="/docs" className="underline">Method</Link>
       </p>
       <div className="grid gap-4 lg:grid-cols-2">
-        <Board title="🎯 Hitters" rows={hitters} tone="hit" />
-        <Board title="💩 Shitters" rows={shitters} tone="shit" />
+        <Board title="🎯 Hitters" rows={hitters.slice(0, TOP)} total={hitters.length} tone="hit" />
+        <Board title="💩 Shitters" rows={shitters.slice(0, TOP)} total={shitters.length} tone="shit" />
       </div>
     </div>
   );
 }
 
-function Board({ title, rows, tone }: { title: string; rows: Ranked[]; tone: "hit" | "shit" }) {
+function Board({ title, rows, total, tone }: { title: string; rows: Ranked[]; total: number; tone: "hit" | "shit" }) {
   const c = tone === "hit" ? "text-hit" : "text-shit";
   return (
     <section className={`card overflow-hidden ${tone === "hit" ? "border-hit/30" : "border-shit/40"}`}>
       <h2 className={`display flex items-center justify-between px-4 py-3 text-2xl ${c}`}>
-        {title} <span className="num text-sm text-mute">{rows.length}</span>
+        {title} <span className="num text-sm text-mute">{rows.length < total ? `top ${rows.length} of ${total}` : total}</span>
       </h2>
       <div className="grid grid-cols-[1.5rem_1fr_3.5rem_3.5rem_3.5rem] items-center gap-2 border-y border-line px-4 py-1 text-[10px] uppercase tracking-wide text-mute sm:grid-cols-[1.5rem_1fr_4rem_4rem_4rem_3rem]">
         <span>#</span><span>KOL</span><span className="text-right">Hit</span><span className="text-right">Pump</span><span className="text-right">Dump</span>
